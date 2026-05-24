@@ -1,0 +1,11 @@
+#canvas {
+	background-image: url(kk.jpg);
+}
+#bestscore {
+	margin: 20px auto;
+	width: 300px;
+	color: rgb(27, 26, 26);
+}
+#gm {
+	background: linear-gradient(rgb(255, 251, 3), rgb(226, 146, 55));
+}
